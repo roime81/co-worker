@@ -11,7 +11,7 @@ Self-hosted, model-agnostic AI workforce with employees, moderators, agents, int
 - Restricted hybrid: local by default; allowlisted outbound routes, classification checks and explicit policy.
 - Air-gapped: local models and services only, signed offline artifacts, no external APIs or telemetry.
 
-Commercial terms, model redistribution rights, security verification and independent review are release gates. Never commit API keys or customer data. Repository is public; proprietary/customer-specific deployment configurations remain separate.
+Commercial terms, model redistribution rights and repository security verification are GitHub release gates; independent production review is a separate subsequent gate. Never commit API keys or customer data. Repository is public; proprietary/customer-specific deployment configurations remain separate.
 
 ## Release approach
-M00–M11 tracked as GitHub issues; milestone dates are provisional planning targets, dependent on engineering capacity, GPU access and customer/security reviews. Every milestone requires test evidence and approval before closure.
+M00–M11 tracked as GitHub issues. Target GitHub tag and release: `co-worker-v1.0-prod`, 22 January 2027 (provisional). This is a repository engineering release, not live production deployment, certification or customer acceptance. Required CI and repository security gates must pass; unavailable real GPU/provider/air-gap environment checks are recorded as pending, never claimed passed. Production validation and rollout are separate.
